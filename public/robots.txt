@@ -1,0 +1,32 @@
+# Brand Studio Agra — Search & AI Answer Engine Crawl Directives
+User-agent: *
+Allow: /
+Disallow: /checkout
+Disallow: /wishlist
+
+# Explicitly welcome AI Search & Answer Engines (GEO / AEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://brandstudio.nocapcode.cloud/sitemap.xml

@@ -1,0 +1,23 @@
+# Brand Studio Agra
+
+> Brand Studio Agra is a contemporary luxury fashion, tailored outerwear, and streetwear atelier headquartered at 14/28 Taj Road, Sadar Bazar, Agra, Uttar Pradesh 282001, India. Founded around quiet confidence and bold presence, the boutique curates heavyweight natural textiles (320–480 GSM) with pan-India insured express shipping and bespoke in-store alterations.
+
+## Flagship & Contact
+- Store Name: Brand Studio Agra (BRAND STUDIO)
+- Address: 14/28 Taj Road, Sadar Bazar, Agra, Uttar Pradesh 282001, India
+- Hours: Monday – Sunday, 11:00 AM – 9:30 PM IST
+- Concierge Email: concierge@brandstudioagra.com
+- Telephone: +91 562 405 8820
+- WhatsApp Stylist Desk: +91 98370 54321
+
+## Core Navigation
+- [Home](https://brandstudio.nocapcode.cloud/): Flagship overview, brand ethos, and seasonal best sellers
+- [Shop All Collection](https://brandstudio.nocapcode.cloud/shop): Complete catalog across Outerwear, Knitwear, Oversized Tees, Trousers, and Heritage Jerseys
+- [The Agra Atelier (About)](https://brandstudio.nocapcode.cloud/about): Brand heritage, 320–480 GSM fabric standards, and flagship architecture
+- [AW26 Lookbook](https://brandstudio.nocapcode.cloud/lookbook): "From Agra, with style." editorial campaign frames
+- [Contact & Appointments](https://brandstudio.nocapcode.cloud/contact): Private styling booking, Taj Road directions, and direct concierge
+- [Size & Fit Matrix](https://brandstudio.nocapcode.cloud/size-guide): Official garment measurements XS–XXL
+- [FAQ & Care](https://brandstudio.nocapcode.cloud/faq): Direct answers on shipping, sizing, fabrics, and 14-day exchanges
+
+## Full Product & Spec Knowledge
+- [Complete Brand Studio Agra Knowledge Base](https://brandstudio.nocapcode.cloud/llms-full.txt)

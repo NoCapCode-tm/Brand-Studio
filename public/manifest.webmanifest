@@ -1,0 +1,16 @@
+{
+  "name": "BRAND STUDIO AGRA",
+  "short_name": "BRAND STUDIO",
+  "description": "Contemporary luxury fashion, outerwear, knitwear, and streetwear curated in Agra, India.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0A0A0A",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
