@@ -1,0 +1,77 @@
+.headerBand {
+  background-color: var(--color-linen);
+  border-bottom: 1px solid var(--color-hairline);
+  padding-block: 3rem;
+}
+
+.eyebrowMb {
+  margin-bottom: 0.75rem;
+}
+
+.bodySection {
+  background-color: var(--color-white);
+  padding-block: 3.5rem;
+}
+
+.emptyBox {
+  padding: 4rem 1.5rem;
+  text-align: center;
+  border: 1px solid var(--color-hairline);
+  background-color: var(--color-linen);
+}
+
+.emptyIcon {
+  color: var(--color-subtle);
+  margin-inline: auto;
+  margin-bottom: 1rem;
+}
+
+.emptyTitle {
+  font-size: 1.125rem;
+  color: var(--color-ink);
+}
+
+.emptySub {
+  font-size: 0.75rem;
+  color: var(--color-muted);
+  margin-top: 0.25rem;
+}
+
+.exploreBtn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.875rem 2rem;
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  font-size: 0.6875rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.5rem 1.5rem;
+}
+
+@media (min-width: 375px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 640px) {
+  .headerBand {
+    padding-block: 4rem;
+  }
+
+  .bodySection {
+    padding-block: 5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

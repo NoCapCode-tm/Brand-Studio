@@ -1,6 +1,13 @@
 # BRAND STUDIO AGRA — Ecommerce Storefront & Digital Atelier
 
-Contemporary luxury apparel & tailored streetwear storefront built with **React + TypeScript + Vite + Tailwind CSS v4 + GSAP ScrollTrigger**, engineered for **320px Mobile to 4K (3840px) Desktop**, bidirectional scroll choreography, **SEO + GEO + AEO**, and zero-config **GitHub Pages** deployment.
+Contemporary men's clothing & streetwear storefront built with **React 18 + JSX + CSS Modules + Vite + GSAP ScrollTrigger + `react-helmet-async` + SSR Hydration**, engineered for **320px Mobile to 4K (3840px) Desktop**, **SEO + GEO + AEO**, and **GitHub Pages** deployment (`brandstudio.nocapcode.cloud`).
+
+## Store Key Details
+- **Address:** 25/34 A/15, Fatehabad Rd, near Gopaldas, Tajganj, Agra, Uttar Pradesh 282001 (Near Rominus Pizza, opposite Zudio and Lenskart)
+- **Hours:** Monday–Sunday, 11:30 AM – 9:30 PM
+- **Phone / WhatsApp / DM:** `+91 84494 53335` (`8449453335`)
+- **Offerings:** Men's shirts, oversized t-shirts, jeans, denim jackets, trousers/cargos, and festive/partywear
+- **Payments:** Credit cards, debit cards, and NFC mobile payments
 
 ## Folder Structure
 
@@ -8,26 +15,31 @@ Contemporary luxury apparel & tailored streetwear storefront built with **React 
 brand-studio/
 ├── .github/workflows/deploy.yml   # Automated GitHub Pages CI/CD pipeline
 ├── public/
-│   ├── favicon.svg                # Brand Studio BS monogram icon
+│   ├── 404.html                   # GitHub Pages SPA path redirect fallback
+│   ├── CNAME                      # brandstudio.nocapcode.cloud
+│   ├── favicon.svg                # BS monogram icon
 │   ├── images/                    # Self-hosted studio & editorial photography
-│   ├── llms.txt                   # GEO standard discovery manifest for LLMs
-│   ├── llms-full.txt              # Complete catalog, specs, & FAQ knowledge base
+│   ├── llms.txt                   # GEO standard discovery manifest for AI search
+│   ├── llms-full.txt              # Complete catalog, store details & FAQ knowledge base
 │   ├── manifest.webmanifest       # PWA metadata
-│   └── robots.txt                 # Crawler & AI search directives
+│   └── robots.txt                 # Search & AI search crawler directives
 ├── scripts/
-│   └── postbuild-seo.mjs          # Generates route snapshots, sitemap.xml, 404.html, .nojekyll
+│   └── postbuild-seo.mjs          # SSR renders every route via dist-ssr, injects Helmet head & sitemap.xml
 ├── src/
-│   ├── animations/gsapMotion.ts   # Bidirectional GSAP + ScrollTrigger (top->bottom & bottom->top)
-│   ├── components/                # Shared luxury UI (Header, Footer, ProductCard, CartDrawer, SearchOverlay, QuickViewModal, ValuePillars, NewsletterSection, ScrollNavigator)
-│   ├── context/StoreContext.tsx   # Persistent Cart, Wishlist, Promo codes (STUDIO10), Toast state
-│   ├── data/catalog.ts            # Products, Categories, Lookbooks, FAQs, Agra store metadata
-│   ├── pages/                     # Home, Shop, ProductDetail, About, Lookbook, Contact, Checkout, Wishlist, FAQ, SizeGuide, Shipping/Privacy/Terms, 404
-│   ├── seo/SeoHead.tsx            # Dynamic per-route meta tags, canonical links, OG/Twitter, JSON-LD
-│   └── styles/index.css           # Tailwind v4 tokens & fluid 4K-to-mobile clamp typography
-└── vite.config.ts
+│   ├── animations/gsapMotion.js   # Bidirectional GSAP + ScrollTrigger (top->bottom & bottom->top)
+│   ├── components/                # Pure .jsx + .module.css components (Header, Footer, LuxurySelect, ProductCard, CartDrawer, etc.)
+│   ├── context/StoreContext.jsx   # Hydration-safe Cart, Wishlist, Promo codes (STUDIO10)
+│   ├── data/catalog.js            # Products, Categories, Lookbooks, FAQs & store info
+│   ├── pages/                     # Pure .jsx + .module.css pages (Home, Shop, ProductDetail, About, Lookbook, Contact, Checkout, Wishlist, InfoPages, 404)
+│   ├── seo/SeoHead.jsx            # React Helmet Async metadata & JSON-LD manager
+│   ├── styles/global.css          # CSS tokens, resets & 4K-to-mobile clamp utilities
+│   ├── App.jsx                    # Shared route tree
+│   ├── entry-server.jsx           # SSR render entry (renderToString + StaticRouter + HelmetProvider)
+│   └── main.jsx                   # Client entry (hydrateRoot on pre-rendered routes / createRoot in dev)
+└── vite.config.js
 ```
 
-## Local Development
+## Local Development & Production Build
 
 ```bash
 npm install
@@ -38,16 +50,7 @@ npm run build
 ## GitHub Pages Deployment (`brandstudio.nocapcode.cloud`)
 
 1. Push this repository to GitHub (`main` branch).
-2. `public/CNAME` is pre-configured with `brandstudio.nocapcode.cloud` (automatically copied into `dist/CNAME`).
-3. Configure DNS at your domain registrar (`nocapcode.cloud`) with a `CNAME` record for `brandstudio` pointing to `<your-github-username>.github.io`.
-4. Go to **Repository Settings -> Pages -> Build and deployment -> Source** and select **GitHub Actions**, then set Custom Domain to `brandstudio.nocapcode.cloud` (and enable **Enforce HTTPS**).
-5. On every push to `main`, `.github/workflows/deploy.yml` builds with `VITE_BASE_PATH=/` and `VITE_SITE_URL=https://brandstudio.nocapcode.cloud`, pre-renders 26 static SEO route snapshots (`dist/<route>/index.html` + `404.html`), generates `sitemap.xml`, and deploys to GitHub Pages.
-
-## Off-Site Actions Recommended to Maximize #1 Rankings (SEO + GEO + AEO)
-
-Code alone establishes technical, schema, and semantic readiness; pairing it with these off-site actions drives #1 rankings on Google, Bing, ChatGPT Search, Perplexity, and Google AI Overviews:
-
-1. **Custom Domain DNS & HTTPS**: Verify `https://brandstudio.nocapcode.cloud` has Enforce HTTPS active in GitHub Pages Settings.
-2. **Google Business Profile (Critical for Agra Local SEO)**: Verify *Brand Studio Agra* at `14/28 Taj Road, Sadar Bazar, Agra 282001` with authentic store photos, hours, and verified client reviews.
-3. **Google Search Console & Bing Webmaster Tools**: Submit `https://brandstudio.nocapcode.cloud/sitemap.xml` immediately after launch and verify indexing.
-4. **Authentic Editorial Press & Reviews**: Feature client reviews with verified structured ratings and build local press / Indian streetwear lookbook mentions back to your canonical URL.
+2. `public/CNAME` is pre-configured with `brandstudio.nocapcode.cloud`.
+3. Add a `CNAME` DNS record (`brandstudio` -> `<your-github-username>.github.io`) on `nocapcode.cloud`.
+4. Go to **Repository Settings -> Pages -> Build and deployment -> Source** and select **GitHub Actions**, then enable **Enforce HTTPS**.
+5. On every push to `main`, `.github/workflows/deploy.yml` runs `npm run build` (building client assets, SSR rendering 26 static route snapshots with `react-helmet-async`, and generating `sitemap.xml` + `404.html`) and deploys to GitHub Pages.

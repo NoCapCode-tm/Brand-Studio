@@ -1,0 +1,214 @@
+.heroBand {
+  background-color: var(--color-white);
+  padding-top: 3.5rem;
+  padding-bottom: 3.5rem;
+}
+
+.eyebrowMb {
+  margin-bottom: 1rem;
+}
+
+.heroTitle {
+  color: var(--color-ink);
+  max-width: 64rem;
+}
+
+.heroCopy {
+  font-size: 0.9375rem;
+  color: var(--color-secondary);
+  max-width: 42rem;
+  margin-top: 1.5rem;
+  line-height: 1.65;
+}
+
+.splitSection {
+  background-color: var(--color-white);
+  padding-bottom: 4rem;
+}
+
+.splitGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  align-items: center;
+}
+
+.mediaBox {
+  overflow: hidden;
+  background-color: var(--color-stone);
+}
+
+.mediaImg {
+  width: 100%;
+  height: 112%;
+  margin-top: -6%;
+  object-fit: cover;
+  aspect-ratio: 16 / 10;
+}
+
+.splitText {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.bodyText {
+  font-size: 0.875rem;
+  color: var(--color-body);
+  line-height: 1.65;
+}
+
+.ctaPad {
+  padding-top: 0.5rem;
+}
+
+.pillarsBand {
+  background-color: var(--color-linen);
+  padding-block: 4rem;
+  border-bottom: 1px solid var(--color-hairline);
+}
+
+.pillarsIntro {
+  max-width: 42rem;
+  margin-bottom: 3rem;
+}
+
+.pillarsTitle {
+  margin-top: 0.5rem;
+}
+
+.cardsGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+}
+
+.card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-hairline);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cardStep {
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  color: var(--color-subtle);
+  font-weight: 500;
+}
+
+.cardTitle {
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.cardText {
+  font-size: 0.8125rem;
+  color: var(--color-secondary);
+  line-height: 1.65;
+}
+
+.darkBand {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  padding-block: 4rem;
+}
+
+.darkGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.darkTextCol {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.darkEyebrow {
+  color: var(--color-subtle);
+}
+
+.darkDesc {
+  font-size: 0.875rem;
+  color: #b5b2aa;
+  line-height: 1.65;
+  max-width: 32rem;
+}
+
+.darkCtas {
+  padding-top: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.whiteBtn {
+  padding: 0.875rem 1.75rem;
+  background-color: var(--color-white);
+  color: var(--color-ink);
+  font-size: 0.6875rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.whiteBtn:hover {
+  background-color: var(--color-sand);
+}
+
+.bagFrame {
+  overflow: hidden;
+}
+
+.bagImg {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+@media (min-width: 640px) {
+  .heroBand {
+    padding-top: 5rem;
+  }
+
+  .splitSection,
+  .pillarsBand,
+  .darkBand {
+    padding-block: 6rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .cardsGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .heroBand {
+    padding-top: 6rem;
+  }
+
+  .splitGrid {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: 3.5rem;
+  }
+
+  .darkGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1920px) {
+  .heroCopy {
+    font-size: 1.125rem;
+  }
+}

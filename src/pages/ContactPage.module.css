@@ -1,0 +1,354 @@
+.heroBand {
+  background-color: var(--color-linen);
+  border-bottom: 1px solid var(--color-hairline);
+  padding-block: 3.5rem;
+}
+
+.eyebrowMb {
+  margin-bottom: 0.75rem;
+}
+
+.heroTitle {
+  max-width: 48rem;
+}
+
+.heroCopy {
+  font-size: 0.875rem;
+  color: var(--color-secondary);
+  margin-top: 1rem;
+  max-width: 36rem;
+  line-height: 1.65;
+}
+
+.mainSection {
+  background-color: var(--color-white);
+  padding-block: 3.5rem;
+}
+
+.splitGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.5rem;
+}
+
+.leftCol {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.storeCard {
+  overflow: hidden;
+  border: 1px solid var(--color-hairline);
+}
+
+.storeImg {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.storeBody {
+  padding: 1.5rem;
+  background-color: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.storeTitle {
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: var(--color-ink);
+  margin-top: 0.25rem;
+}
+
+.metaStack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  font-size: 0.8125rem;
+  color: var(--color-body);
+}
+
+.metaRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  line-height: 1.55;
+}
+
+.metaIcon {
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+  color: var(--color-ink);
+}
+
+.landmark {
+  color: var(--color-muted);
+}
+
+.metaLink {
+  font-weight: 500;
+}
+
+.metaLink:hover {
+  text-decoration: underline;
+}
+
+.socialSection {
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-hairline);
+}
+
+.socialEyebrow {
+  margin-bottom: 0.75rem;
+}
+
+.socialPills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.socialPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.375rem 0.75rem;
+  border: 1px solid var(--color-hairline);
+  font-size: 0.65625rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: border-color 0.2s ease;
+}
+
+.socialPill:hover {
+  border-color: var(--color-ink);
+}
+
+.directionsCard {
+  padding: 1.5rem;
+  background-color: var(--color-linen);
+  border: 1px solid var(--color-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.directionsCopy {
+  font-size: 0.75rem;
+  color: var(--color-body);
+  line-height: 1.6;
+}
+
+.directionsLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  padding-top: 0.25rem;
+}
+
+.mutedLink {
+  color: var(--color-muted);
+}
+
+.mutedLink:hover {
+  color: var(--color-ink);
+}
+
+.formCard {
+  border: 1px solid var(--color-hairline);
+  padding: 1.5rem;
+  background-color: var(--color-white);
+}
+
+.formHeading {
+  margin-top: 0.5rem;
+}
+
+.successBox {
+  margin-top: 2rem;
+  padding: 2rem;
+  background-color: var(--color-linen);
+  border: 1px solid var(--color-ink);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.successIcon {
+  width: 2.5rem;
+  height: 2.5rem;
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.successTitle {
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.successCopy {
+  font-size: 0.875rem;
+  color: var(--color-secondary);
+  line-height: 1.6;
+}
+
+.form {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.fieldGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+.fieldLabel {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.underlineInput {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid var(--color-border-strong);
+  padding-block: 0.625rem;
+  font-size: 0.875rem;
+  outline: none;
+  background: transparent;
+  transition: border-color 0.2s ease;
+}
+
+.underlineInput:focus {
+  border-bottom-color: var(--color-ink);
+}
+
+.textarea {
+  width: 100%;
+  border: 1px solid var(--color-border-strong);
+  padding: 0.875rem;
+  font-size: 0.875rem;
+  outline: none;
+  background: transparent;
+  resize: vertical;
+  transition: border-color 0.2s ease;
+}
+
+.textarea:focus {
+  border-color: var(--color-ink);
+}
+
+.submitBtn {
+  width: 100%;
+  padding: 1rem 2.5rem;
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  font-size: 0.6875rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.submitBtn:hover {
+  background-color: #262626;
+}
+
+.faqBand {
+  background-color: var(--color-linen);
+  border-top: 1px solid var(--color-hairline);
+  padding-block: 4rem;
+}
+
+.faqInner {
+  max-width: 56rem;
+}
+
+.faqTitle {
+  margin-bottom: 2rem;
+}
+
+.faqList {
+  border-top: 1px solid var(--color-border-strong);
+  border-bottom: 1px solid var(--color-border-strong);
+}
+
+.faqItem {
+  padding-block: 1rem;
+  border-bottom: 1px solid var(--color-border-strong);
+}
+
+.faqItem:last-child {
+  border-bottom: none;
+}
+
+.faqBtn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: left;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.faqPlus {
+  font-size: 1.125rem;
+  flex-shrink: 0;
+}
+
+.faqAnswer {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--color-secondary);
+  line-height: 1.65;
+}
+
+@media (min-width: 640px) {
+  .heroBand,
+  .faqBand {
+    padding-block: 5rem;
+  }
+
+  .mainSection {
+    padding-block: 5rem;
+  }
+
+  .formCard {
+    padding: 2.5rem;
+  }
+
+  .fieldGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .submitBtn {
+    width: auto;
+  }
+}
+
+@media (min-width: 1024px) {
+  .mainSection {
+    padding-block: 6rem;
+  }
+
+  .splitGrid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 4rem;
+  }
+
+  .formCard {
+    padding: 3rem;
+  }
+}

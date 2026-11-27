@@ -1,0 +1,177 @@
+.footer {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  border-top: 1px solid #1f1f1f;
+}
+
+.inner {
+  padding-block: 4rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 3rem;
+}
+
+.brandCol {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.wordmarkLink {
+  display: inline-block;
+}
+
+.wordmark {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  letter-spacing: 0.2em;
+  font-weight: 500;
+  display: block;
+  color: var(--color-white);
+}
+
+.submark {
+  font-size: 0.5625rem;
+  letter-spacing: 0.44em;
+  color: var(--color-subtle);
+  text-transform: uppercase;
+  display: block;
+  margin-top: 0.25rem;
+}
+
+.bio {
+  font-size: 0.8125rem;
+  color: #a5a29b;
+  line-height: 1.65;
+  max-width: 24rem;
+}
+
+.metaList {
+  padding-top: 0.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  font-size: 0.75rem;
+  color: #c7c3bb;
+}
+
+.metaItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  line-height: 1.5;
+}
+
+.metaIcon {
+  color: var(--color-sand);
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.metaLink {
+  transition: color 0.2s ease;
+}
+
+.metaLink:hover {
+  color: var(--color-white);
+}
+
+.linkCol {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.colHeading {
+  font-size: 0.625rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #8a8780;
+  font-weight: 500;
+}
+
+.linkList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  font-size: 0.8125rem;
+  color: #d7d4ce;
+}
+
+.footerLink {
+  transition: color 0.2s ease;
+}
+
+.footerLink:hover {
+  color: var(--color-white);
+}
+
+.bottomBar {
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid #222222;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.65625rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #8a8780;
+}
+
+.socialGroup {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.socialLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  transition: color 0.2s ease;
+}
+
+.socialLink:hover {
+  color: var(--color-white);
+}
+
+@media (min-width: 640px) {
+  .inner {
+    padding-block: 5rem;
+  }
+
+  .bottomBar {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .inner {
+    padding-block: 6rem;
+  }
+
+  .grid {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 2fr) minmax(0, 3fr) minmax(0, 3fr);
+    gap: 2.5rem;
+  }
+}
+
+@media (min-width: 1920px) {
+  .inner {
+    padding-block: 7rem;
+  }
+}

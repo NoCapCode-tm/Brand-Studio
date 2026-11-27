@@ -1,0 +1,438 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--color-hairline);
+  transition: all 0.3s ease;
+}
+
+.progressTrack {
+  position: relative;
+  height: 2px;
+  width: 100%;
+  background: transparent;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  width: 100%;
+  background-color: var(--color-ink);
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 4rem;
+  transition: height 0.3s ease;
+}
+
+.innerScrolled {
+  height: 3.5rem;
+}
+
+.leftSlot {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.menuButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-left: -0.5rem;
+  color: var(--color-ink);
+  transition: opacity 0.2s ease;
+}
+
+.menuButton:hover {
+  opacity: 0.7;
+}
+
+.desktopNav {
+  display: none;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.dropdownWrap {
+  position: relative;
+}
+
+.dropdownTrigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.65625rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--color-secondary);
+  padding-block: 0.5rem;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.dropdownTrigger:hover {
+  color: var(--color-ink);
+}
+
+.chevron {
+  transition: transform 0.2s ease;
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+.dropdownBridge {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  padding-top: 0.25rem;
+  z-index: 50;
+  width: 18rem;
+  animation: bsDropdownIn 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dropdownMenu {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-ink);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.12), 0 8px 10px -6px rgba(0, 0, 0, 0.08);
+  padding-block: 0.5rem;
+}
+
+.dropdownItem {
+  display: block;
+  padding: 0.65rem 1rem;
+  border-bottom: 1px solid #f2f1ee;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dropdownItem:last-child {
+  border-bottom: none;
+}
+
+.dropdownItem:hover {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+}
+
+.dropdownTitle {
+  display: block;
+  font-size: 0.6875rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.dropdownMeta {
+  display: block;
+  font-size: 0.625rem;
+  color: var(--color-muted);
+  margin-top: 0.15rem;
+  transition: color 0.2s ease;
+}
+
+.dropdownItem:hover .dropdownMeta {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.navLink {
+  font-size: 0.65625rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--color-secondary);
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.navLink:hover {
+  color: var(--color-ink);
+}
+
+.navLinkActive {
+  color: var(--color-ink);
+  text-decoration: underline;
+  text-underline-offset: 8px;
+  text-decoration-thickness: 1.5px;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-shrink: 0;
+  padding-inline: 0.5rem;
+  transition: opacity 0.2s ease;
+}
+
+.logo:hover {
+  opacity: 0.8;
+}
+
+.logoMain {
+  font-family: var(--font-serif);
+  font-size: 1.1875rem;
+  letter-spacing: 0.18em;
+  font-weight: 500;
+  color: var(--color-ink);
+  line-height: 1;
+}
+
+.logoSub {
+  font-size: 0.5rem;
+  letter-spacing: 0.46em;
+  color: var(--color-muted);
+  margin-top: 0.25rem;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.rightSlot {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  flex: 1;
+}
+
+.utilityButton {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.375rem;
+  color: var(--color-ink);
+  font-size: 0.65625rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.utilityButton:hover {
+  opacity: 0.65;
+}
+
+.utilityLabelDesktop {
+  display: none;
+}
+
+.utilityLabelBag {
+  display: none;
+}
+
+.badgeDot {
+  position: absolute;
+  top: -0.125rem;
+  right: -0.125rem;
+  min-width: 0.9375rem;
+  height: 0.9375rem;
+  padding-inline: 0.25rem;
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  font-size: 0.5625rem;
+  line-height: 0.9375rem;
+  text-align: center;
+  border-radius: 9999px;
+  font-weight: 500;
+}
+
+.badgeMobileOnly {
+  display: inline-block;
+}
+
+/* Mobile Drawer */
+.drawerRoot {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+}
+
+.drawerBackdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(2px);
+}
+
+.drawerPanel {
+  position: relative;
+  z-index: 10;
+  width: 86vw;
+  max-width: 24rem;
+  background-color: var(--color-white);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem;
+  overflow-y: auto;
+  border-right: 1px solid var(--color-hairline);
+}
+
+.drawerTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--color-hairline);
+}
+
+.drawerBrand {
+  font-family: var(--font-serif);
+  font-size: 1.125rem;
+  letter-spacing: 0.18em;
+  font-weight: 500;
+  display: block;
+}
+
+.drawerSub {
+  font-size: 0.5rem;
+  letter-spacing: 0.4em;
+  color: var(--color-muted);
+  text-transform: uppercase;
+  display: block;
+  margin-top: 0.15rem;
+}
+
+.closeButton {
+  padding: 0.5rem;
+  margin-right: -0.5rem;
+  color: var(--color-ink);
+}
+
+.mobileLinks {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.mobileLink {
+  font-size: 1.0625rem;
+  letter-spacing: -0.01em;
+  color: var(--color-ink);
+  padding-block: 0.3rem;
+  border-bottom: 1px solid #f2f1ee;
+  transition: transform 0.2s ease;
+}
+
+.mobileLink:hover {
+  transform: translateX(4px);
+}
+
+.drawerFooter {
+  padding-top: 2rem;
+  border-top: 1px solid var(--color-hairline);
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.drawerAddress {
+  font-size: 0.75rem;
+  color: #4a4843;
+  line-height: 1.5;
+}
+
+.drawerHours {
+  font-size: 0.75rem;
+  color: var(--color-muted);
+}
+
+.drawerPhone {
+  font-size: 0.75rem;
+  color: var(--color-ink);
+  font-weight: 500;
+}
+
+@media (min-width: 640px) {
+  .inner {
+    height: 4.5rem;
+  }
+
+  .innerScrolled {
+    height: 4rem;
+  }
+
+  .logoMain {
+    font-size: 1.375rem;
+  }
+
+  .logoSub {
+    font-size: 0.5625rem;
+  }
+
+  .rightSlot {
+    gap: 1.25rem;
+  }
+
+  .utilityLabelBag {
+    display: inline;
+  }
+
+  .badgeMobileOnly {
+    display: none;
+  }
+}
+
+@media (min-width: 1024px) {
+  .menuButton,
+  .drawerRoot {
+    display: none;
+  }
+
+  .desktopNav {
+    display: flex;
+  }
+}
+
+@media (min-width: 1280px) {
+  .desktopNav {
+    gap: 1.75rem;
+  }
+
+  .utilityLabelDesktop {
+    display: inline;
+  }
+}
+
+@media (min-width: 1920px) {
+  .inner {
+    height: 5rem;
+  }
+
+  .desktopNav {
+    gap: 2.5rem;
+  }
+
+  .dropdownTrigger,
+  .navLink,
+  .utilityButton {
+    font-size: 0.75rem;
+  }
+
+  .logoMain {
+    font-size: 1.625rem;
+  }
+
+  .rightSlot {
+    gap: 1.75rem;
+  }
+}

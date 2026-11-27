@@ -1,0 +1,54 @@
+import { useEffect, useState } from 'react';
+import { ArrowDown, ArrowUp } from 'lucide-react';
+import gsap from 'gsap';
+import styles from './ScrollNavigator.module.css';
+
+export function ScrollNavigator() {
+  const [scrollState, setScrollState] = useState('top');
+
+  useEffect(() => {
+    const onScroll = () => {
+      const y = window.scrollY;
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      if (y < 140) setScrollState('top');
+      else if (max - y < 180) setScrollState('bottom');
+      else setScrollState('middle');
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  const scrollToY = (targetY) => {
+    const proxy = { y: window.scrollY };
+    gsap.to(proxy, {
+      y: targetY,
+      duration: 1.05,
+      ease: 'power3.inOut',
+      onUpdate: () => window.scrollTo(0, proxy.y),
+    });
+  };
+
+  return (
+    <div className={styles.root} aria-label="Page Scroll Navigation">
+      <button
+        type="button"
+        onClick={() => scrollToY(0)}
+        disabled={scrollState === 'top'}
+        aria-label="Scroll smoothly to top"
+        className={styles.btn}
+      >
+        <ArrowUp size={14} />
+      </button>
+      <button
+        type="button"
+        onClick={() => scrollToY(document.documentElement.scrollHeight - window.innerHeight)}
+        disabled={scrollState === 'bottom'}
+        aria-label="Scroll smoothly to bottom"
+        className={styles.btn}
+      >
+        <ArrowDown size={14} />
+      </button>
+    </div>
+  );
+}

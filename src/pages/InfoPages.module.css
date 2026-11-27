@@ -1,0 +1,210 @@
+.headerBand {
+  background-color: var(--color-linen);
+  border-bottom: 1px solid var(--color-hairline);
+  padding-block: 3.5rem;
+}
+
+.eyebrowMb {
+  margin-bottom: 0.75rem;
+}
+
+.desc {
+  font-size: 0.875rem;
+  color: var(--color-secondary);
+  margin-top: 0.75rem;
+  max-width: 40rem;
+  line-height: 1.65;
+}
+
+.bodySection {
+  background-color: var(--color-white);
+  padding-block: 3.5rem;
+}
+
+.narrowWrap {
+  max-width: 56rem;
+}
+
+.faqList {
+  border-top: 1px solid var(--color-hairline);
+  border-bottom: 1px solid var(--color-hairline);
+}
+
+.faqItem {
+  padding-block: 1.25rem;
+  border-bottom: 1px solid var(--color-hairline);
+}
+
+.faqItem:last-child {
+  border-bottom: none;
+}
+
+.faqBtn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: left;
+}
+
+.faqCat {
+  font-size: 0.59375rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-subtle);
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.faqQ {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.faqPlus {
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.faqA {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--color-body);
+  line-height: 1.65;
+}
+
+/* Size Table */
+.tableContainer {
+  overflow-x: auto;
+  border: 1px solid var(--color-hairline);
+}
+
+.table {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+}
+
+.theadRow {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  font-size: 0.65625rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.th {
+  padding: 1rem 1.25rem;
+  font-weight: 500;
+}
+
+.tbodyRow {
+  border-bottom: 1px solid var(--color-hairline);
+}
+
+.tbodyRow:last-child {
+  border-bottom: none;
+}
+
+.tbodyRow:hover {
+  background-color: var(--color-linen);
+}
+
+.tdSize {
+  padding: 0.875rem 1.25rem;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.tdVal {
+  padding: 0.875rem 1.25rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-body);
+}
+
+.helpCard {
+  margin-top: 2.5rem;
+  padding: 1.5rem;
+  background-color: var(--color-linen);
+  border: 1px solid var(--color-hairline);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.helpTitle {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.helpCopy {
+  font-size: 0.75rem;
+  color: var(--color-secondary);
+  margin-top: 0.25rem;
+}
+
+.helpBtn {
+  padding: 0.75rem 1.5rem;
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  font-size: 0.65625rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 500;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* Policy Sections */
+.policyWrap {
+  max-width: 48rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.policyArticle {
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--color-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.policyArticle:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.policyHeading {
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: var(--color-ink);
+}
+
+.policyText {
+  font-size: 0.875rem;
+  color: var(--color-body);
+  line-height: 1.65;
+}
+
+@media (min-width: 640px) {
+  .headerBand,
+  .bodySection {
+    padding-block: 5rem;
+  }
+
+  .faqQ {
+    font-size: 1.125rem;
+  }
+
+  .helpCard {
+    flex-direction: row;
+    align-items: center;
+  }
+}

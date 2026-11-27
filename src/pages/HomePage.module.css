@@ -1,0 +1,564 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 78vh;
+  min-height: 540px;
+  max-height: 960px;
+  overflow: hidden;
+  background-color: #d9cebe;
+}
+
+.heroMedia {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.heroScrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.2) 55%, transparent 100%);
+}
+
+.heroContent {
+  position: relative;
+  z-index: 10;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-bottom: 3.5rem;
+}
+
+.heroTextBox {
+  max-width: 36rem;
+  color: var(--color-white);
+}
+
+.heroEyebrow {
+  color: rgba(255, 255, 255, 0.86);
+  margin-bottom: 0.75rem;
+}
+
+.heroTitle {
+  color: var(--color-white);
+}
+
+.heroCtas {
+  margin-top: 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.heroPrimaryBtn {
+  padding: 0.875rem 1.75rem;
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  font-size: 0.65625rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 500;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.heroPrimaryBtn:hover {
+  background-color: var(--color-white);
+  color: var(--color-ink);
+}
+
+/* Section 2: Heritage Split */
+.heritageSection {
+  background-color: var(--color-white);
+  padding-block: 4rem;
+}
+
+.heritageHeader {
+  max-width: 56rem;
+}
+
+.eyebrowSpacing {
+  margin-bottom: 0.75rem;
+}
+
+.heritageGrid {
+  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  align-items: center;
+}
+
+.storefrontCard {
+  overflow: hidden;
+  background-color: var(--color-stone);
+}
+
+.storefrontMediaWrap {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.storefrontImg {
+  width: 100%;
+  height: 112%;
+  margin-top: -6%;
+  object-fit: cover;
+}
+
+.storefrontCaption {
+  padding: 0.625rem 1rem;
+  background-color: var(--color-linen);
+  border-top: 1px solid var(--color-hairline);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.captionLeft {
+  font-size: 0.59375rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.captionRight {
+  font-size: 0.59375rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-ink);
+}
+
+.heritageCopy {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.leadText {
+  font-size: 0.9375rem;
+  color: var(--color-body);
+  line-height: 1.65;
+}
+
+.subText {
+  font-size: 0.875rem;
+  color: var(--color-muted);
+  line-height: 1.65;
+}
+
+.heritageLinks {
+  padding-top: 0.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+.mutedLink {
+  color: var(--color-muted);
+}
+
+.mutedLink:hover {
+  color: var(--color-ink);
+}
+
+/* Section 4: Categories */
+.categoriesSection {
+  background-color: var(--color-white);
+  padding-block: 4rem;
+}
+
+.catHeader {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.catShopLink {
+  display: none;
+  margin-top: 0.75rem;
+}
+
+.catGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.75rem;
+}
+
+.catCard {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background-color: #e8e4de;
+  display: block;
+}
+
+.catImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.catCard:hover .catImg {
+  transform: scale(1.05);
+}
+
+.catScrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.62) 0%, rgba(0, 0, 0, 0.1) 50%, transparent 100%);
+  opacity: 0.86;
+  transition: opacity 0.3s ease;
+}
+
+.catCard:hover .catScrim {
+  opacity: 0.96;
+}
+
+.catTopTag {
+  position: absolute;
+  top: 0.875rem;
+  left: 0.875rem;
+  font-size: 0.59375rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+}
+
+.catBottom {
+  position: absolute;
+  inset-inline: 1rem;
+  bottom: 1rem;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.5rem;
+  color: var(--color-white);
+}
+
+.catTitle {
+  font-size: 0.75rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.catCount {
+  font-size: 0.65625rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 0.15rem;
+}
+
+.catArrow {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.catCard:hover .catArrow {
+  background-color: var(--color-white);
+  color: var(--color-ink);
+}
+
+/* Section 5: Best Sellers */
+.bestsellersSection {
+  background-color: var(--color-white);
+  padding-bottom: 4rem;
+}
+
+.sectionBar {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--color-hairline);
+  margin-bottom: 2rem;
+}
+
+.eyebrowMb {
+  margin-bottom: 0.5rem;
+}
+
+.productGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.5rem 1rem;
+}
+
+/* Section 6: From Agra Strip */
+.editorialBand {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  overflow: hidden;
+}
+
+.editorialGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.editorialIntro {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 18.75rem;
+}
+
+.editorialEyebrow {
+  color: var(--color-subtle);
+}
+
+.editorialCopy {
+  margin-block: 2rem;
+}
+
+.editorialDesc {
+  font-size: 0.8125rem;
+  color: #b5b2aa;
+  margin-top: 1.25rem;
+  line-height: 1.65;
+  max-width: 20rem;
+}
+
+.editorialFrame {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background-color: #1d1d1d;
+  border-top: 1px solid #222222;
+}
+
+.editorialImg {
+  width: 100%;
+  height: 112%;
+  margin-top: -6%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.7s ease;
+}
+
+.editorialFrame:hover .editorialImg {
+  transform: scale(1.05);
+}
+
+.editorialOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.72) 0%, transparent 55%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.5rem;
+}
+
+.editorialFrame:hover .editorialOverlay {
+  opacity: 1;
+}
+
+.overlaySeason {
+  font-size: 0.59375rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-sand);
+}
+
+.overlayTitle {
+  font-size: 0.875rem;
+  color: var(--color-white);
+  font-weight: 500;
+  margin-top: 0.25rem;
+}
+
+@media (min-width: 375px) {
+  .catGrid,
+  .productGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 640px) {
+  .heroContent {
+    padding-bottom: 5rem;
+  }
+
+  .heroCtas {
+    margin-top: 2.25rem;
+  }
+
+  .heroPrimaryBtn {
+    padding: 1rem 2.25rem;
+    font-size: 0.6875rem;
+  }
+
+  .heritageSection,
+  .categoriesSection {
+    padding-block: 6rem;
+  }
+
+  .bestsellersSection {
+    padding-bottom: 6rem;
+  }
+
+  .catHeader {
+    flex-direction: row;
+    align-items: flex-end;
+    margin-bottom: 3.5rem;
+  }
+
+  .catShopLink {
+    display: inline-flex;
+  }
+
+  .catHeading {
+    text-align: right;
+  }
+
+  .catGrid {
+    gap: 1rem;
+  }
+
+  .catTitle {
+    font-size: 0.8125rem;
+  }
+
+  .productGrid {
+    gap: 3rem 1.5rem;
+  }
+
+  .sectionBar {
+    margin-bottom: 2.5rem;
+  }
+
+  .editorialIntro {
+    padding: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .heroContent {
+    padding-bottom: 6rem;
+  }
+
+  .heritageSection,
+  .categoriesSection {
+    padding-block: 7rem;
+  }
+
+  .heritageGrid {
+    margin-top: 4rem;
+    grid-template-columns: minmax(0, 6fr) minmax(0, 1fr) minmax(0, 5fr);
+    gap: 0;
+  }
+
+  .heritageCardSlot {
+    grid-column: 1 / 2;
+  }
+
+  .heritageCopy {
+    grid-column: 3 / 4;
+  }
+
+  .catGrid,
+  .productGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .bestsellersSection {
+    padding-bottom: 7rem;
+  }
+
+  .editorialGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .editorialIntro {
+    padding: 2.5rem;
+    min-height: 32.5rem;
+  }
+
+  .editorialFrame {
+    aspect-ratio: auto;
+    height: 100%;
+    border-top: none;
+    border-left: 1px solid #222222;
+  }
+}
+
+@media (min-width: 1280px) {
+  .editorialIntro {
+    padding: 3.5rem;
+  }
+}
+
+@media (min-width: 1920px) {
+  .hero {
+    max-height: 1120px;
+  }
+
+  .heroTextBox {
+    max-width: 48rem;
+  }
+
+  .heroContent {
+    padding-bottom: 8rem;
+  }
+
+  .heritageSection {
+    padding-block: 5.5rem 7rem;
+  }
+
+  .categoriesSection {
+    padding-block: 7rem;
+  }
+
+  .bestsellersSection {
+    padding-bottom: 7.5rem;
+  }
+
+  .catGrid {
+    gap: 1.5rem;
+  }
+
+  .catTitle {
+    font-size: 0.875rem;
+  }
+
+  .productGrid {
+    column-gap: 2rem;
+  }
+
+  .leadText {
+    font-size: 1.125rem;
+  }
+
+  .editorialIntro {
+    padding: 5rem;
+    min-height: 42.5rem;
+  }
+}
+
+@media (min-width: 2560px) {
+  .hero {
+    max-height: 1380px;
+  }
+}

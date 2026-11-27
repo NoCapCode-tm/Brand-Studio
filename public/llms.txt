@@ -1,23 +1,29 @@
 # Brand Studio Agra
 
-> Brand Studio Agra is a contemporary luxury fashion, tailored outerwear, and streetwear atelier headquartered at 14/28 Taj Road, Sadar Bazar, Agra, Uttar Pradesh 282001, India. Founded around quiet confidence and bold presence, the boutique curates heavyweight natural textiles (320–480 GSM) with pan-India insured express shipping and bespoke in-store alterations.
+> Brand Studio Agra is a contemporary men's clothing boutique located at 25/34 A/15, Fatehabad Rd, near Gopaldas, Tajganj, Agra, Uttar Pradesh 282001 (near Rominus Pizza, opposite Zudio and Lenskart). Open Monday–Sunday, 11:30 AM – 9:30 PM. Offerings include men's shirts, oversized t-shirts, jeans, denim jackets, trousers/cargos, and festive/partywear.
 
-## Flagship & Contact
+## Key Details & Contact
 - Store Name: Brand Studio Agra (BRAND STUDIO)
-- Address: 14/28 Taj Road, Sadar Bazar, Agra, Uttar Pradesh 282001, India
-- Hours: Monday – Sunday, 11:00 AM – 9:30 PM IST
-- Concierge Email: concierge@brandstudioagra.com
-- Telephone: +91 562 405 8820
-- WhatsApp Stylist Desk: +91 98370 54321
+- Address: 25/34 A/15, Fatehabad Rd, near Gopaldas, Tajganj, Agra, Uttar Pradesh 282001
+- Landmark: Near Rominus Pizza, opposite Zudio and Lenskart
+- Hours: Monday–Sunday, 11:30 AM – 9:30 PM
+- Phone / WhatsApp / DM: +91 84494 53335 (8449453335)
+- Offerings: Men's shirts, oversized t-shirts, jeans, denim jackets, trousers/cargos, and festive/partywear
+- Payments Accepted: Credit cards, debit cards, and NFC mobile payments
+
+## Official Social & Directory Profiles
+- Instagram: https://www.instagram.com/brandstudio.agra_/?hl=en
+- Facebook: https://www.facebook.com/p/Brand-Studio-61552937624918/
+- IndiaMART: https://www.indiamart.com/brand-studio-agra/
 
 ## Core Navigation
 - [Home](https://brandstudio.nocapcode.cloud/): Flagship overview, brand ethos, and seasonal best sellers
 - [Shop All Collection](https://brandstudio.nocapcode.cloud/shop): Complete catalog across Outerwear, Knitwear, Oversized Tees, Trousers, and Heritage Jerseys
-- [The Agra Atelier (About)](https://brandstudio.nocapcode.cloud/about): Brand heritage, 320–480 GSM fabric standards, and flagship architecture
+- [The Agra Atelier (About)](https://brandstudio.nocapcode.cloud/about): Brand heritage, 320–480 GSM fabric standards, and Tajganj flagship
 - [AW26 Lookbook](https://brandstudio.nocapcode.cloud/lookbook): "From Agra, with style." editorial campaign frames
-- [Contact & Appointments](https://brandstudio.nocapcode.cloud/contact): Private styling booking, Taj Road directions, and direct concierge
+- [Contact & Appointments](https://brandstudio.nocapcode.cloud/contact): Fatehabad Rd directions, WhatsApp/DM desk, and direct concierge
 - [Size & Fit Matrix](https://brandstudio.nocapcode.cloud/size-guide): Official garment measurements XS–XXL
-- [FAQ & Care](https://brandstudio.nocapcode.cloud/faq): Direct answers on shipping, sizing, fabrics, and 14-day exchanges
+- [FAQ & Care](https://brandstudio.nocapcode.cloud/faq): Direct answers on shipping, sizing, payments, and 14-day exchanges
 
 ## Full Product & Spec Knowledge
 - [Complete Brand Studio Agra Knowledge Base](https://brandstudio.nocapcode.cloud/llms-full.txt)

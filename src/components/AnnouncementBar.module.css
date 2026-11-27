@@ -1,0 +1,32 @@
+.bar {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 1rem;
+  overflow: hidden;
+}
+
+.text {
+  font-size: 0.5625rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  text-align: center;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: opacity 0.5s ease;
+}
+
+@media (min-width: 640px) {
+  .bar {
+    height: 2.25rem;
+  }
+
+  .text {
+    font-size: 0.625rem;
+  }
+}
