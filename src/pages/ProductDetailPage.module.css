@@ -195,7 +195,7 @@
 
 .sizeGrid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(3.2rem, 1fr));
   gap: 0.5rem;
 }
 
@@ -400,7 +400,7 @@
 
   .stickyBox {
     position: sticky;
-    top: 7rem;
+    top: calc(var(--header-offset) + 1.5rem);
   }
 
   .relatedGrid {

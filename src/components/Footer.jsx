@@ -18,7 +18,7 @@ export function Footer() {
 
             <div className={styles.metaList}>
               <p className={styles.metaItem}>
-                <MapPin size={14} className={styles.metaIcon} />
+                <MapPin className={`bs-icon-sm ${styles.metaIcon}`} />
                 <span>
                   {BRAND_INFO.address.street}, {BRAND_INFO.address.city},{' '}
                   {BRAND_INFO.address.state} {BRAND_INFO.address.postalCode} (
@@ -26,17 +26,17 @@ export function Footer() {
                 </span>
               </p>
               <p className={styles.metaItem}>
-                <Clock size={14} className={styles.metaIcon} />
+                <Clock className={`bs-icon-sm ${styles.metaIcon}`} />
                 <span>{BRAND_INFO.hours}</span>
               </p>
               <p className={styles.metaItem}>
-                <Phone size={14} className={styles.metaIcon} />
+                <Phone className={`bs-icon-sm ${styles.metaIcon}`} />
                 <a href={`tel:${BRAND_INFO.phoneRaw}`} className={styles.metaLink}>
                   Phone / WhatsApp / DM: {BRAND_INFO.phone}
                 </a>
               </p>
               <p className={styles.metaItem}>
-                <CreditCard size={14} className={styles.metaIcon} />
+                <CreditCard className={`bs-icon-sm ${styles.metaIcon}`} />
                 <span>Accepted: {BRAND_INFO.payments}</span>
               </p>
             </div>
@@ -150,7 +150,7 @@ export function Footer() {
               rel="noreferrer"
               className={styles.socialLink}
             >
-              INSTAGRAM <ArrowUpRight size={12} />
+              INSTAGRAM <ArrowUpRight className="bs-icon-xs" />
             </a>
             <a
               href={BRAND_INFO.socials.facebook}
@@ -158,7 +158,7 @@ export function Footer() {
               rel="noreferrer"
               className={styles.socialLink}
             >
-              FACEBOOK <ArrowUpRight size={12} />
+              FACEBOOK <ArrowUpRight className="bs-icon-xs" />
             </a>
             <a
               href={BRAND_INFO.socials.indiamart}
@@ -166,7 +166,7 @@ export function Footer() {
               rel="noreferrer"
               className={styles.socialLink}
             >
-              INDIAMART <ArrowUpRight size={12} />
+              INDIAMART <ArrowUpRight className="bs-icon-xs" />
             </a>
             <a
               href={BRAND_INFO.socials.mapsUrl}

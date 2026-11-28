@@ -85,15 +85,19 @@ export function Header() {
               className={styles.menuButton}
               aria-label="Open navigation menu"
             >
-              <Menu size={20} strokeWidth={1.5} />
+              <Menu className="bs-icon-lg" strokeWidth={1.5} />
             </button>
 
             <nav aria-label="Primary navigation" className={styles.desktopNav}>
               <div
                 ref={shopMenuRef}
                 className={styles.dropdownWrap}
-                onMouseEnter={() => setShopMenuOpen(true)}
-                onMouseLeave={() => setShopMenuOpen(false)}
+                onPointerEnter={(e) => {
+                  if (e.pointerType === 'mouse') setShopMenuOpen(true);
+                }}
+                onPointerLeave={(e) => {
+                  if (e.pointerType === 'mouse') setShopMenuOpen(false);
+                }}
               >
                 <button
                   type="button"
@@ -104,8 +108,7 @@ export function Header() {
                 >
                   <span>SHOP</span>
                   <ChevronDown
-                    size={12}
-                    className={`${styles.chevron} ${shopMenuOpen ? styles.chevronOpen : ''}`}
+                    className={`bs-icon-xs ${styles.chevron} ${shopMenuOpen ? styles.chevronOpen : ''}`}
                   />
                 </button>
 
@@ -157,7 +160,7 @@ export function Header() {
               className={styles.utilityButton}
               aria-label="Search catalog"
             >
-              <Search size={16} strokeWidth={1.5} />
+              <Search className="bs-icon-md" strokeWidth={1.5} />
               <span className={styles.utilityLabelDesktop}>SEARCH</span>
             </button>
 
@@ -166,7 +169,7 @@ export function Header() {
               className={styles.utilityButton}
               aria-label={`Saved wishlist (${wishlist.length} items)`}
             >
-              <Heart size={16} strokeWidth={1.5} />
+              <Heart className="bs-icon-md" strokeWidth={1.5} />
               {wishlist.length > 0 && <span className={styles.badgeDot}>{wishlist.length}</span>}
             </Link>
 
@@ -176,7 +179,7 @@ export function Header() {
               className={styles.utilityButton}
               aria-label={`Open shopping bag (${cartCount} items)`}
             >
-              <ShoppingBag size={16} strokeWidth={1.5} />
+              <ShoppingBag className="bs-icon-md" strokeWidth={1.5} />
               <span className={styles.utilityLabelBag}>BAG ({cartCount})</span>
               <span className={`${styles.badgeDot} ${styles.badgeMobileOnly}`}>{cartCount}</span>
             </button>
@@ -206,7 +209,7 @@ export function Header() {
                   className={styles.closeButton}
                   aria-label="Close navigation menu"
                 >
-                  <X size={20} strokeWidth={1.5} />
+                  <X className="bs-icon-lg" strokeWidth={1.5} />
                 </button>
               </div>
 
@@ -216,6 +219,8 @@ export function Header() {
                   { label: 'Shop All Collection', to: '/shop' },
                   { label: 'New Arrivals', to: '/shop?filter=new' },
                   { label: 'Outerwear & Denim Jackets', to: '/collections/outerwear' },
+                  { label: 'Oversized T-Shirts', to: '/collections/tees' },
+                  { label: 'Trousers, Jeans & Cargos', to: '/collections/trousers' },
                   { label: 'Knitwear & Shirts', to: '/collections/knitwear' },
                   { label: 'AW26 Lookbook', to: '/lookbook' },
                   { label: 'The Agra Atelier', to: '/about' },

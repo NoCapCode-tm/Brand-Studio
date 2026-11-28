@@ -67,7 +67,7 @@ export function HomePage() {
                 EXPLORE COLLECTION
               </Link>
               <Link to="/about" className="bs-link-hairline">
-                OUR STORY <ArrowRight size={14} />
+                OUR STORY <ArrowRight className="bs-icon-xs" />
               </Link>
             </div>
           </div>
@@ -116,10 +116,10 @@ export function HomePage() {
               </p>
               <div className={styles.heritageLinks}>
                 <Link to="/about" className="bs-link-hairline">
-                  READ OUR STORY <ArrowRight size={14} />
+                  READ OUR STORY <ArrowRight className="bs-icon-xs" />
                 </Link>
                 <Link to="/contact" className={`bs-link-hairline ${styles.mutedLink}`}>
-                  VISIT AGRA STORE <ArrowRight size={14} />
+                  VISIT AGRA STORE <ArrowRight className="bs-icon-xs" />
                 </Link>
               </div>
             </div>
@@ -137,7 +137,7 @@ export function HomePage() {
             <div>
               <p className="bs-eyebrow">CATEGORIES</p>
               <Link to="/shop" className={`bs-link-hairline ${styles.catShopLink}`}>
-                SHOP BY CATEGORY <ArrowRight size={14} />
+                SHOP BY CATEGORY <ArrowRight className="bs-icon-xs" />
               </Link>
             </div>
             <h2 id="essentials-heading" className={`bs-display-section ${styles.catHeading}`}>
@@ -171,7 +171,7 @@ export function HomePage() {
                     <p className={styles.catCount}>{cat.count} Styles</p>
                   </div>
                   <span className={styles.catArrow}>
-                    <ArrowRight size={14} />
+                    <ArrowRight className="bs-icon-xs" />
                   </span>
                 </div>
               </Link>
@@ -192,7 +192,7 @@ export function HomePage() {
             </div>
 
             <Link to="/shop" className="bs-link-hairline">
-              VIEW ALL <ArrowRight size={14} />
+              VIEW ALL <ArrowRight className="bs-icon-xs" />
             </Link>
           </div>
 
@@ -226,7 +226,7 @@ export function HomePage() {
 
             <div>
               <Link to="/lookbook" className="bs-link-hairline">
-                DISCOVER LOOKBOOK <ArrowRight size={14} />
+                DISCOVER LOOKBOOK <ArrowRight className="bs-icon-xs" />
               </Link>
             </div>
           </div>

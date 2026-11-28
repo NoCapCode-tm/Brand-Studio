@@ -15,6 +15,34 @@
   --color-hairline: #e5e5e3;
   --color-border-strong: #d8d5ce;
   --color-success: #2d5a3d;
+
+  /* Fluid Icon Scale — 320px Mobile through 3840px 4K UHD */
+  --icon-xs: clamp(0.75rem, 0.7rem + 0.14vw, 1.05rem);
+  --icon-sm: clamp(0.875rem, 0.82rem + 0.18vw, 1.25rem);
+  --icon-md: clamp(1rem, 0.94rem + 0.24vw, 1.45rem);
+  --icon-lg: clamp(1.25rem, 1.15rem + 0.3vw, 1.75rem);
+  --icon-xl: clamp(2rem, 1.8rem + 0.55vw, 3rem);
+
+  /* Sticky Offset synced with AnnouncementBar + Header */
+  --header-offset: 6.125rem;
+}
+
+@media (min-width: 640px) {
+  :root {
+    --header-offset: 6.75rem;
+  }
+}
+
+@media (min-width: 1920px) {
+  :root {
+    --header-offset: 7.5rem;
+  }
+}
+
+@media (min-width: 2560px) {
+  :root {
+    --header-offset: 8.5rem;
+  }
 }
 
 *,
@@ -94,11 +122,42 @@ ol {
   outline-offset: 2px;
 }
 
+/* Fluid Icon Utility Classes */
+.bs-icon-xs {
+  width: var(--icon-xs);
+  height: var(--icon-xs);
+  flex-shrink: 0;
+}
+
+.bs-icon-sm {
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+  flex-shrink: 0;
+}
+
+.bs-icon-md {
+  width: var(--icon-md);
+  height: var(--icon-md);
+  flex-shrink: 0;
+}
+
+.bs-icon-lg {
+  width: var(--icon-lg);
+  height: var(--icon-lg);
+  flex-shrink: 0;
+}
+
+.bs-icon-xl {
+  width: var(--icon-xl);
+  height: var(--icon-xl);
+  flex-shrink: 0;
+}
+
 /* Global Editorial Utilities — Responsive from 320px Mobile to 4K 3840px */
 .bs-container {
   width: 100%;
   margin-inline: auto;
-  padding-inline: clamp(1rem, 3.2vw, 5rem);
+  padding-inline: clamp(0.875rem, 3.2vw, 5rem);
   max-width: 100%;
 }
 
@@ -110,13 +169,20 @@ ol {
 
 @media (min-width: 2560px) {
   .bs-container {
-    max-width: 2400px;
+    max-width: 2480px;
     padding-inline: 6rem;
   }
 }
 
+@media (min-width: 3400px) {
+  .bs-container {
+    max-width: 3120px;
+    padding-inline: 7.5rem;
+  }
+}
+
 .bs-eyebrow {
-  font-size: clamp(0.625rem, 0.58rem + 0.16vw, 0.78rem);
+  font-size: clamp(0.625rem, 0.56rem + 0.18vw, 0.875rem);
   letter-spacing: 0.22em;
   text-transform: uppercase;
   font-weight: 500;
@@ -124,21 +190,21 @@ ol {
 }
 
 .bs-display-hero {
-  font-size: clamp(2.15rem, 1.4rem + 3.2vw, 5.25rem);
+  font-size: clamp(2rem, 1.35rem + 3.2vw, 5.75rem);
   line-height: 1.02;
   letter-spacing: -0.03em;
   font-weight: 400;
 }
 
 .bs-display-section {
-  font-size: clamp(1.85rem, 1.2rem + 2.4vw, 4.1rem);
+  font-size: clamp(1.75rem, 1.15rem + 2.4vw, 4.4rem);
   line-height: 1.05;
   letter-spacing: -0.03em;
   font-weight: 400;
 }
 
 .bs-display-sub {
-  font-size: clamp(1.45rem, 1.05rem + 1.4vw, 2.75rem);
+  font-size: clamp(1.375rem, 1rem + 1.4vw, 3rem);
   line-height: 1.1;
   letter-spacing: -0.025em;
   font-weight: 400;
@@ -149,7 +215,7 @@ ol {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  font-size: clamp(0.6875rem, 0.65rem + 0.14vw, 0.8125rem);
+  font-size: clamp(0.6875rem, 0.64rem + 0.15vw, 0.875rem);
   letter-spacing: 0.18em;
   text-transform: uppercase;
   font-weight: 500;

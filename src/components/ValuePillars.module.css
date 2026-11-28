@@ -31,14 +31,14 @@
 }
 
 .title {
-  font-size: 0.875rem;
+  font-size: clamp(0.875rem, 0.84rem + 0.16vw, 1.125rem);
   font-weight: 500;
   color: var(--color-ink);
   letter-spacing: -0.01em;
 }
 
 .subtitle {
-  font-size: 0.71875rem;
+  font-size: clamp(0.71875rem, 0.68rem + 0.12vw, 0.9375rem);
   color: var(--color-muted);
   margin-top: 0.2rem;
 }

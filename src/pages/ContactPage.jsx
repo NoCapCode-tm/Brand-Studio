@@ -109,7 +109,7 @@ export function ContactPage() {
 
                 <div className={styles.metaStack}>
                   <p className={styles.metaRow}>
-                    <MapPin size={16} className={styles.metaIcon} />
+                    <MapPin className={`bs-icon-md ${styles.metaIcon}`} />
                     <span>
                       {BRAND_INFO.address.street}
                       <br />
@@ -121,19 +121,19 @@ export function ContactPage() {
                   </p>
 
                   <p className={styles.metaRow}>
-                    <Clock size={16} className={styles.metaIcon} />
+                    <Clock className={`bs-icon-md ${styles.metaIcon}`} />
                     <span>{BRAND_INFO.hours}</span>
                   </p>
 
                   <p className={styles.metaRow}>
-                    <Phone size={16} className={styles.metaIcon} />
+                    <Phone className={`bs-icon-md ${styles.metaIcon}`} />
                     <a href={`tel:${BRAND_INFO.phoneRaw}`} className={styles.metaLink}>
                       {BRAND_INFO.phone} (Call / DM)
                     </a>
                   </p>
 
                   <p className={styles.metaRow}>
-                    <MessageCircle size={16} className={styles.metaIcon} />
+                    <MessageCircle className={`bs-icon-md ${styles.metaIcon}`} />
                     <a
                       href={BRAND_INFO.whatsappUrl}
                       target="_blank"
@@ -145,7 +145,7 @@ export function ContactPage() {
                   </p>
 
                   <p className={styles.metaRow}>
-                    <CreditCard size={16} className={styles.metaIcon} />
+                    <CreditCard className={`bs-icon-md ${styles.metaIcon}`} />
                     <span>Payments: {BRAND_INFO.payments}</span>
                   </p>
                 </div>
@@ -161,7 +161,7 @@ export function ContactPage() {
                       rel="noreferrer"
                       className={styles.socialPill}
                     >
-                      Instagram <ArrowUpRight size={12} />
+                      Instagram <ArrowUpRight className="bs-icon-xs" />
                     </a>
                     <a
                       href={BRAND_INFO.socials.facebook}
@@ -169,7 +169,7 @@ export function ContactPage() {
                       rel="noreferrer"
                       className={styles.socialPill}
                     >
-                      Facebook <ArrowUpRight size={12} />
+                      Facebook <ArrowUpRight className="bs-icon-xs" />
                     </a>
                     <a
                       href={BRAND_INFO.socials.indiamart}
@@ -177,7 +177,7 @@ export function ContactPage() {
                       rel="noreferrer"
                       className={styles.socialPill}
                     >
-                      IndiaMART <ArrowUpRight size={12} />
+                      IndiaMART <ArrowUpRight className="bs-icon-xs" />
                     </a>
                   </div>
                 </div>
@@ -221,7 +221,7 @@ export function ContactPage() {
               {submitted ? (
                 <div className={styles.successBox}>
                   <div className={styles.successIcon}>
-                    <Check size={20} />
+                    <Check className="bs-icon-lg" />
                   </div>
                   <h3 className={styles.successTitle}>Request received by Brand Studio Agra</h3>
                   <p className={styles.successCopy}>

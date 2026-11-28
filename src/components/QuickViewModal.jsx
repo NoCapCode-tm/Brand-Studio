@@ -36,7 +36,7 @@ export function QuickViewModal() {
           className={styles.closeBtn}
           aria-label="Close quick view"
         >
-          <X size={16} strokeWidth={1.5} />
+          <X className="bs-icon-sm" strokeWidth={1.5} />
         </button>
 
         <div className={styles.mediaWrap} style={{ backgroundColor: quickViewProduct.backdropColor }}>
@@ -115,7 +115,7 @@ export function QuickViewModal() {
                 className={styles.wishBtn}
               >
                 <Heart
-                  size={16}
+                  className="bs-icon-md"
                   fill={saved ? '#0A0A0A' : 'none'}
                   color="#0A0A0A"
                 />
@@ -127,7 +127,7 @@ export function QuickViewModal() {
               onClick={() => setQuickViewProduct(null)}
               className={styles.detailsLink}
             >
-              VIEW FULL GARMENT DETAILS <ArrowRight size={14} />
+              VIEW FULL GARMENT DETAILS <ArrowRight className="bs-icon-xs" />
             </Link>
           </div>
         </div>

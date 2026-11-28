@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { ArrowUpDown, SlidersHorizontal, X } from 'lucide-react';
 import { BRAND_INFO, CATEGORIES, PRODUCTS } from '../data/catalog';
@@ -9,6 +9,17 @@ import { SeoHead } from '../seo/SeoHead';
 import styles from './ShopPage.module.css';
 
 const ALL_SIZES = ['XS', 'S', 'M', 'L', 'XL', 'XXL'];
+
+const COLLECTION_META = {
+  ...Object.fromEntries(CATEGORIES.map((c) => [c.slug, c])),
+  outerwear: {
+    slug: 'outerwear',
+    title: 'OUTERWEAR & JACKETS',
+    eyebrow: 'SEASONAL LAYERS',
+    tagline:
+      'Brushed moleskin zip blousons, grain leather bombers, matte winter puffers, and heavy wool overshirts from Tajganj, Agra.',
+  },
+};
 
 const SORT_OPTIONS = [
   { value: 'featured', label: 'SORT: FEATURED' },
@@ -21,18 +32,25 @@ export function ShopPage() {
   const { category: paramCategory } = useParams();
   const [searchParams, setSearchParams] = useSearchParams();
 
-  const initialCategory = paramCategory ?? searchParams.get('category') ?? 'all';
-  const initialFilter = searchParams.get('filter') ?? '';
-  const initialQuery = searchParams.get('q') ?? '';
+  const urlCategory = paramCategory ?? searchParams.get('category') ?? 'all';
+  const urlOnlyNew = searchParams.get('filter') === 'new';
+  const urlQuery = searchParams.get('q') ?? '';
 
-  const [selectedCategory, setSelectedCategory] = useState(initialCategory);
+  const [selectedCategory, setSelectedCategory] = useState(urlCategory);
   const [selectedSize, setSelectedSize] = useState('ALL');
-  const [onlyNew, setOnlyNew] = useState(initialFilter === 'new');
+  const [onlyNew, setOnlyNew] = useState(urlOnlyNew);
   const [sortBy, setSortBy] = useState('featured');
-  const [searchTerm, setSearchTerm] = useState(initialQuery);
+  const [searchTerm, setSearchTerm] = useState(urlQuery);
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
 
-  const activeCategoryMeta = CATEGORIES.find((c) => c.slug === selectedCategory);
+  // Sync state when navigating between /shop, /shop?filter=new, and /collections/:category via Header dropdown
+  useEffect(() => {
+    setSelectedCategory(urlCategory);
+    setOnlyNew(urlOnlyNew);
+    setSearchTerm(urlQuery);
+  }, [urlCategory, urlOnlyNew, urlQuery]);
+
+  const activeCategoryMeta = COLLECTION_META[selectedCategory];
 
   const filteredProducts = useMemo(() => {
     let list = [...PRODUCTS];
@@ -191,7 +209,7 @@ export function ShopPage() {
             onClick={() => setMobileFiltersOpen((o) => !o)}
             className={styles.mobileFilterBtn}
           >
-            <SlidersHorizontal size={14} />
+            <SlidersHorizontal className="bs-icon-xs" />
             FILTERS
           </button>
 
@@ -218,7 +236,7 @@ export function ShopPage() {
               onChange={(val) => setSortBy(val)}
               variant="box"
               align="right"
-              icon={<ArrowUpDown size={14} />}
+              icon={<ArrowUpDown className="bs-icon-xs" />}
               className={styles.sortSelect}
             />
           </div>
@@ -272,7 +290,7 @@ export function ShopPage() {
                     onClick={() => setSearchTerm('')}
                     aria-label="Clear search"
                   >
-                    <X size={12} />
+                    <X className="bs-icon-xs" />
                   </button>
                 </span>
               )}

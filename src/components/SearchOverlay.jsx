@@ -38,7 +38,7 @@ export function SearchOverlay() {
       <div className={styles.panel}>
         <div className={`bs-container ${styles.inner}`}>
           <div className={styles.inputRow}>
-            <Search size={20} strokeWidth={1.5} className={styles.searchIcon} />
+            <Search strokeWidth={1.5} className={`bs-icon-lg ${styles.searchIcon}`} />
             <input
               type="search"
               autoFocus
@@ -53,7 +53,7 @@ export function SearchOverlay() {
               className={styles.closeBtn}
               aria-label="Close search"
             >
-              <X size={20} strokeWidth={1.5} />
+              <X strokeWidth={1.5} className="bs-icon-lg" />
             </button>
           </div>
 
@@ -81,7 +81,7 @@ export function SearchOverlay() {
                 onClick={() => setSearchOpen(false)}
                 className="bs-link-hairline"
               >
-                VIEW ALL IN SHOP <ArrowRight size={14} />
+                VIEW ALL IN SHOP <ArrowRight className="bs-icon-xs" />
               </Link>
             </div>
 

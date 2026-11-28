@@ -58,7 +58,7 @@ export function CartDrawer() {
             className={styles.closeBtn}
             aria-label="Close shopping bag"
           >
-            <X size={20} strokeWidth={1.5} />
+            <X className="bs-icon-lg" strokeWidth={1.5} />
           </button>
         </div>
 
@@ -76,7 +76,7 @@ export function CartDrawer() {
         <div className={styles.body}>
           {cart.length === 0 ? (
             <div className={styles.emptyState}>
-              <ShoppingBag size={40} strokeWidth={1.2} className={styles.emptyIcon} />
+              <ShoppingBag strokeWidth={1.2} className={`bs-icon-xl ${styles.emptyIcon}`} />
               <p className={styles.emptyTitle}>Your bag is currently empty.</p>
               <p className={styles.emptyDesc}>
                 Explore shirts, oversized tees, denim jackets, cargos, and festive wear.
@@ -112,7 +112,7 @@ export function CartDrawer() {
                         className={styles.removeBtn}
                         aria-label={`Remove ${item.product.name}`}
                       >
-                        <Trash2 size={14} />
+                        <Trash2 className="bs-icon-sm" />
                       </button>
                     </div>
                     <p className={styles.itemMeta}>
@@ -130,7 +130,7 @@ export function CartDrawer() {
                         className={styles.qtyBtn}
                         aria-label="Decrease quantity"
                       >
-                        <Minus size={12} />
+                        <Minus className="bs-icon-xs" />
                       </button>
                       <span className={styles.qtyVal}>{item.quantity}</span>
                       <button
@@ -141,7 +141,7 @@ export function CartDrawer() {
                         className={styles.qtyBtn}
                         aria-label="Increase quantity"
                       >
-                        <Plus size={12} />
+                        <Plus className="bs-icon-xs" />
                       </button>
                     </div>
 
@@ -159,7 +159,7 @@ export function CartDrawer() {
           <div className={styles.footer}>
             <form onSubmit={handleApplyPromo} className={styles.promoForm}>
               <div className={styles.promoInputWrap}>
-                <Tag size={14} className={styles.promoIcon} />
+                <Tag className={`bs-icon-xs ${styles.promoIcon}`} />
                 <input
                   type="text"
                   value={codeInput}

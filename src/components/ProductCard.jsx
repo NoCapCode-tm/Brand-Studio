@@ -42,7 +42,7 @@ export function ProductCard({ product }) {
             className={styles.circleBtn}
           >
             <Heart
-              size={14}
+              className="bs-icon-sm"
               strokeWidth={1.6}
               fill={saved ? '#0A0A0A' : 'none'}
               color="#0A0A0A"
@@ -55,7 +55,7 @@ export function ProductCard({ product }) {
             aria-label={`Quick view ${product.name}`}
             className={`${styles.circleBtn} ${styles.quickEyeBtn}`}
           >
-            <Eye size={14} strokeWidth={1.6} color="#0A0A0A" />
+            <Eye className="bs-icon-sm" strokeWidth={1.6} color="#0A0A0A" />
           </button>
         </div>
 

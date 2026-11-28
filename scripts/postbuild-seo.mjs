@@ -72,7 +72,7 @@ function buildRouteHtml(routePath) {
 
   let out = templateHtml
     .replace('<!--helmet-head-->', headTags)
-    .replace('<!--ssr-outlet-->', appHtml);
+    .replace('<div id="root"><!--ssr-outlet--></div>', `<div id="root" data-ssr-route="${routePath}">${appHtml}</div>`);
 
   if (helmet?.htmlAttributes?.toString()) {
     out = out.replace(/<html[^>]*>/, `<html ${helmet.htmlAttributes.toString()}>`);
@@ -82,14 +82,20 @@ function buildRouteHtml(routePath) {
 }
 
 // 1. Pre-render every indexable route with SSR + Helmet tags for instant HTTP 200 & hydrateRoot
+// Write both /<route>/index.html (trailing-slash) and /<route>.html (extensionless preview/CDN match)
 for (const entry of STATIC_ROUTES) {
   const renderedHtml = buildRouteHtml(entry.route);
   if (entry.route === '/') {
     fs.writeFileSync(path.join(distDir, 'index.html'), renderedHtml, 'utf8');
   } else {
-    const targetDir = path.join(distDir, entry.route.replace(/^\/+/, ''));
+    const cleanRel = entry.route.replace(/^\/+/, '');
+    const targetDir = path.join(distDir, cleanRel);
     fs.mkdirSync(targetDir, { recursive: true });
     fs.writeFileSync(path.join(targetDir, 'index.html'), renderedHtml, 'utf8');
+
+    const flatHtmlPath = path.join(distDir, `${cleanRel}.html`);
+    fs.mkdirSync(path.dirname(flatHtmlPath), { recursive: true });
+    fs.writeFileSync(flatHtmlPath, renderedHtml, 'utf8');
   }
 }
 

@@ -1,9 +1,7 @@
 .hero {
   position: relative;
   width: 100%;
-  height: 78vh;
-  min-height: 540px;
-  max-height: 960px;
+  height: clamp(460px, 78svh, 1280px);
   overflow: hidden;
   background-color: #d9cebe;
 }
@@ -20,7 +18,13 @@
 .heroScrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.2) 55%, transparent 100%);
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.56) 0%,
+    rgba(0, 0, 0, 0.24) 55%,
+    transparent 100%
+  ),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.42) 0%, transparent 45%);
 }
 
 .heroContent {
@@ -115,9 +119,10 @@
   background-color: var(--color-linen);
   border-top: 1px solid var(--color-hairline);
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.5rem;
+  gap: 0.25rem 0.75rem;
 }
 
 .captionLeft {
@@ -260,8 +265,8 @@
 }
 
 .catArrow {
-  width: 2rem;
-  height: 2rem;
+  width: clamp(2rem, 1.85rem + 0.45vw, 2.75rem);
+  height: clamp(2rem, 1.85rem + 0.45vw, 2.75rem);
   border-radius: 9999px;
   border: 1px solid rgba(255, 255, 255, 0.6);
   display: flex;
@@ -449,8 +454,17 @@
     margin-bottom: 2.5rem;
   }
 
+  .editorialGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .editorialIntro {
     padding: 3rem;
+  }
+
+  .editorialFrame {
+    border-top: 1px solid #222222;
+    border-left: 1px solid #222222;
   }
 }
 

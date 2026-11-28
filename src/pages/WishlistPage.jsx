@@ -30,7 +30,7 @@ export function WishlistPage() {
         <div className="bs-container">
           {savedProducts.length === 0 ? (
             <div className={styles.emptyBox}>
-              <Heart size={32} strokeWidth={1.2} className={styles.emptyIcon} />
+              <Heart strokeWidth={1.2} className={`bs-icon-xl ${styles.emptyIcon}`} />
               <p className={styles.emptyTitle}>No saved garments yet.</p>
               <p className={styles.emptySub}>
                 Tap the heart icon on any piece to curate your private Agra wardrobe list.

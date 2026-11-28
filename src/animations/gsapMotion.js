@@ -128,13 +128,13 @@ export function initBidirectionalMotion(scopeEl) {
         );
       });
 
-      // 5. Bidirectional Section Reveals (scroll down & scroll up)
+      // 5. Bidirectional Section Reveals (scroll down & scroll up without hiding offscreen content)
       const reveals = scopeEl.querySelectorAll('[data-gsap="reveal"]');
       reveals.forEach((el) => {
         const rect = el.getBoundingClientRect();
         const alreadyVisible = rect.top < window.innerHeight * 0.96;
         if (!alreadyVisible) {
-          gsap.set(el, { opacity: 0, y: travelY });
+          gsap.set(el, { opacity: 0.08, y: travelY * 0.85 });
         } else {
           gsap.set(el, { opacity: 1, y: 0 });
         }
@@ -146,34 +146,30 @@ export function initBidirectionalMotion(scopeEl) {
           onEnter: () => {
             gsap.fromTo(
               el,
-              { y: travelY, opacity: 0 },
-              { y: 0, opacity: 1, duration: 0.78, ease: 'power3.out', overwrite: 'auto' }
+              { y: travelY * 0.85, opacity: 0.08 },
+              {
+                y: 0,
+                opacity: 1,
+                duration: 0.78,
+                ease: 'power3.out',
+                overwrite: 'auto',
+                clearProps: 'transform,opacity',
+              }
             );
           },
           onEnterBack: () => {
             gsap.fromTo(
               el,
-              { y: -travelY * 0.75, opacity: 0.15 },
-              { y: 0, opacity: 1, duration: 0.72, ease: 'power3.out', overwrite: 'auto' }
+              { y: -travelY * 0.65, opacity: 0.35 },
+              {
+                y: 0,
+                opacity: 1,
+                duration: 0.72,
+                ease: 'power3.out',
+                overwrite: 'auto',
+                clearProps: 'transform,opacity',
+              }
             );
-          },
-          onLeave: () => {
-            gsap.to(el, {
-              y: -travelY * 0.45,
-              opacity: 0.25,
-              duration: 0.4,
-              ease: 'power2.in',
-              overwrite: 'auto',
-            });
-          },
-          onLeaveBack: () => {
-            gsap.to(el, {
-              y: travelY * 0.65,
-              opacity: 0,
-              duration: 0.4,
-              ease: 'power2.in',
-              overwrite: 'auto',
-            });
           },
         });
       });
@@ -181,39 +177,65 @@ export function initBidirectionalMotion(scopeEl) {
       // 6. Bidirectional Clip-Path Image Curtains
       const curtains = scopeEl.querySelectorAll('[data-gsap="curtain"]');
       curtains.forEach((el) => {
-        gsap.fromTo(
-          el,
-          { clipPath: 'inset(8% 0% 8% 0%)', scale: 1.05 },
-          {
-            clipPath: 'inset(0% 0% 0% 0%)',
-            scale: 1,
-            duration: 0.9,
-            ease: 'power3.out',
-            scrollTrigger: {
-              trigger: el,
-              start: 'top 88%',
-              end: 'bottom 14%',
-              toggleActions: 'play reverse play reverse',
-            },
-          }
-        );
+        const rect = el.getBoundingClientRect();
+        if (rect.top >= window.innerHeight * 0.95) {
+          gsap.set(el, { clipPath: 'inset(6% 0% 6% 0%)', scale: 1.04 });
+        }
+        ScrollTrigger.create({
+          trigger: el,
+          start: 'top 92%',
+          end: 'bottom 10%',
+          onEnter: () => {
+            gsap.fromTo(
+              el,
+              { clipPath: 'inset(6% 0% 6% 0%)', scale: 1.04 },
+              {
+                clipPath: 'inset(0% 0% 0% 0%)',
+                scale: 1,
+                duration: 0.88,
+                ease: 'power3.out',
+                overwrite: 'auto',
+                clearProps: 'clipPath,transform',
+              }
+            );
+          },
+          onEnterBack: () => {
+            gsap.fromTo(
+              el,
+              { clipPath: 'inset(3% 0% 3% 0%)', scale: 1.02 },
+              {
+                clipPath: 'inset(0% 0% 0% 0%)',
+                scale: 1,
+                duration: 0.75,
+                ease: 'power3.out',
+                overwrite: 'auto',
+                clearProps: 'clipPath,transform',
+              }
+            );
+          },
+        });
       });
 
-      // 7. Bidirectional Batch Staggered Cards
+      // 7. Bidirectional Batch Staggered Cards (stays accessible at opacity: 1 when settled)
       const grids = scopeEl.querySelectorAll('[data-gsap="stagger-grid"]');
       grids.forEach((grid) => {
         const items = Array.from(grid.querySelectorAll('[data-gsap-item]'));
         if (items.length === 0) return;
 
-        gsap.set(items, { opacity: 0, y: travelY });
+        const gridRect = grid.getBoundingClientRect();
+        if (gridRect.top >= window.innerHeight * 0.96) {
+          gsap.set(items, { opacity: 0.08, y: travelY * 0.8 });
+        } else {
+          gsap.set(items, { opacity: 1, y: 0 });
+        }
 
         ScrollTrigger.batch(items, {
-          start: 'top 90%',
+          start: 'top 92%',
           end: 'bottom 8%',
           onEnter: (batch) => {
             gsap.fromTo(
               batch,
-              { y: travelY, opacity: 0 },
+              { y: travelY * 0.8, opacity: 0.08 },
               {
                 y: 0,
                 opacity: 1,
@@ -221,13 +243,14 @@ export function initBidirectionalMotion(scopeEl) {
                 stagger: { each: 0.08, from: 'start' },
                 ease: 'power3.out',
                 overwrite: 'auto',
+                clearProps: 'transform,opacity',
               }
             );
           },
           onEnterBack: (batch) => {
             gsap.fromTo(
               batch,
-              { y: -travelY * 0.7, opacity: 0.15 },
+              { y: -travelY * 0.6, opacity: 0.35 },
               {
                 y: 0,
                 opacity: 1,
@@ -235,24 +258,9 @@ export function initBidirectionalMotion(scopeEl) {
                 stagger: { each: 0.07, from: 'end' },
                 ease: 'power3.out',
                 overwrite: 'auto',
+                clearProps: 'transform,opacity',
               }
             );
-          },
-          onLeave: (batch) => {
-            gsap.to(batch, {
-              y: -travelY * 0.35,
-              opacity: 0.25,
-              duration: 0.35,
-              overwrite: 'auto',
-            });
-          },
-          onLeaveBack: (batch) => {
-            gsap.to(batch, {
-              y: travelY * 0.55,
-              opacity: 0,
-              duration: 0.35,
-              overwrite: 'auto',
-            });
           },
         });
       });

@@ -27,6 +27,41 @@
   }
 
   .text {
-    font-size: 0.625rem;
+    font-size: 0.625rem;.bar {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 0.75rem;
+  overflow: hidden;
+}
+
+.text {
+  font-size: clamp(0.5rem, 0.45rem + 0.16vw, 0.75rem);
+  letter-spacing: clamp(0.12em, 0.1em + 0.08vw, 0.22em);
+  text-transform: uppercase;
+  text-align: center;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: opacity 0.5s ease;
+}
+
+@media (min-width: 640px) {
+  .bar {
+    height: 2.25rem;
+    padding-inline: 1rem;
+  }
+}
+
+@media (min-width: 2560px) {
+  .bar {
+    height: 2.75rem;
+  }
+}
+
   }
 }

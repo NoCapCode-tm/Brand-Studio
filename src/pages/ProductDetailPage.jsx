@@ -168,7 +168,7 @@ export function ProductDetailPage() {
                 <div className={styles.sizeHeader}>
                   <span className={styles.sizeHeading}>SELECT SIZE — {selectedSize}</span>
                   <Link to="/size-guide" className={styles.sizeMatrixLink}>
-                    <Ruler size={14} /> Size &amp; Fit Matrix
+                    <Ruler className="bs-icon-xs" /> Size &amp; Fit Matrix
                   </Link>
                 </div>
                 <div className={styles.sizeGrid}>
@@ -202,7 +202,7 @@ export function ProductDetailPage() {
                   className={styles.wishBtn}
                 >
                   <Heart
-                    size={16}
+                    className="bs-icon-md"
                     fill={saved ? '#0A0A0A' : 'none'}
                     color="#0A0A0A"
                   />
@@ -211,11 +211,11 @@ export function ProductDetailPage() {
 
               <div className={styles.trustGrid}>
                 <div className={styles.trustItem}>
-                  <Truck size={16} className={styles.trustIcon} />
+                  <Truck className={`bs-icon-md ${styles.trustIcon}`} />
                   <span>Free express India shipping above ₹4,999</span>
                 </div>
                 <div className={styles.trustItem}>
-                  <ShieldCheck size={16} className={styles.trustIcon} />
+                  <ShieldCheck className={`bs-icon-md ${styles.trustIcon}`} />
                   <span>14-day effortless exchange &amp; Tajganj fitting</span>
                 </div>
               </div>
@@ -241,7 +241,7 @@ export function ProductDetailPage() {
                       <ul className={styles.detailList}>
                         {product.details.map((d) => (
                           <li key={d} className={styles.detailItem}>
-                            <Check size={14} className={styles.checkIcon} />
+                            <Check className={`bs-icon-xs ${styles.checkIcon}`} />
                             <span>{d}</span>
                           </li>
                         ))}
@@ -307,7 +307,7 @@ export function ProductDetailPage() {
               <h2 className={`bs-display-sub ${styles.relatedTitle}`}>Paired at the Studio</h2>
             </div>
             <Link to="/shop" className="bs-link-hairline">
-              VIEW ALL <ArrowRight size={14} />
+              VIEW ALL <ArrowRight className="bs-icon-xs" />
             </Link>
           </div>
           <div data-gsap="stagger-grid" className={styles.relatedGrid}>

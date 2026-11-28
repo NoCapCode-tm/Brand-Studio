@@ -122,7 +122,7 @@ export function LookbookPage() {
                   </div>
 
                   <Link to="/shop" className="bs-link-hairline">
-                    EXPLORE FULL COLLECTION <ArrowRight size={14} />
+                    EXPLORE FULL COLLECTION <ArrowRight className="bs-icon-xs" />
                   </Link>
                 </div>
               </article>

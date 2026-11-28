@@ -258,6 +258,13 @@
 .promoInputWrap {
   position: relative;
   flex: 1;
+  min-width: 0;
+}
+
+@media (min-width: 1920px) {
+  .panel {
+    max-width: 34rem;
+  }
 }
 
 .promoIcon {

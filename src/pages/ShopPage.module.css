@@ -49,7 +49,7 @@
 
 .toolbar {
   position: sticky;
-  top: 5.75rem;
+  top: var(--header-offset);
   z-index: 20;
   background-color: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(12px);
@@ -57,12 +57,12 @@
 }
 
 .toolbarInner {
-  padding-block: 0.875rem;
+  padding-block: 0.75rem;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem;
+  gap: 0.625rem;
 }
 
 .categoryTabs {
@@ -104,19 +104,24 @@
 .mobileFilterBtn {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  padding: 0.5rem 0.875rem;
+  gap: 0.45rem;
+  min-height: 2.5rem;
+  padding: 0.5rem 0.75rem;
   border: 1px solid var(--color-hairline);
-  font-size: 0.65625rem;
-  letter-spacing: 0.18em;
+  font-size: 0.625rem;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
+  flex-shrink: 0;
 }
 
 .rightControls {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
+  gap: 0.625rem;
   margin-left: auto;
+  flex: 1 1 auto;
+  min-width: 0;
+  justify-content: flex-end;
 }
 
 .sizeFilterGroup {
@@ -154,7 +159,9 @@
 }
 
 .sortSelect {
-  min-width: 11.25rem;
+  width: auto;
+  max-width: min(15rem, 100%);
+  min-width: 8.75rem;
 }
 
 .mobileDrawer {
@@ -262,8 +269,15 @@
     padding-block: 4rem;
   }
 
-  .toolbar {
-    top: 6.375rem;
+  .toolbarInner {
+    padding-block: 0.875rem;
+    gap: 0.75rem;
+  }
+
+  .sortSelect {
+    width: max-content;
+    min-width: clamp(13rem, 11.5rem + 2.6vw, 18.5rem);
+    max-width: 100%;
   }
 
   .tagline {

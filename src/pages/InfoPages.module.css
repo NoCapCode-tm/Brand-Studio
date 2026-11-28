@@ -97,8 +97,9 @@
 }
 
 .th {
-  padding: 1rem 1.25rem;
+  padding: clamp(0.65rem, 0.5rem + 0.5vw, 1.15rem) clamp(0.65rem, 0.5rem + 0.6vw, 1.35rem);
   font-weight: 500;
+  white-space: nowrap;
 }
 
 .tbodyRow {
@@ -114,15 +115,16 @@
 }
 
 .tdSize {
-  padding: 0.875rem 1.25rem;
+  padding: clamp(0.65rem, 0.5rem + 0.45vw, 1rem) clamp(0.65rem, 0.5rem + 0.6vw, 1.35rem);
   font-weight: 500;
   color: var(--color-ink);
 }
 
 .tdVal {
-  padding: 0.875rem 1.25rem;
+  padding: clamp(0.65rem, 0.5rem + 0.45vw, 1rem) clamp(0.65rem, 0.5rem + 0.6vw, 1.35rem);
   font-variant-numeric: tabular-nums;
   color: var(--color-body);
+  white-space: nowrap;
 }
 
 .helpCard {

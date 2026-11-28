@@ -38,7 +38,7 @@ export function ScrollNavigator() {
         aria-label="Scroll smoothly to top"
         className={styles.btn}
       >
-        <ArrowUp size={14} />
+        <ArrowUp className="bs-icon-sm" />
       </button>
       <button
         type="button"
@@ -47,7 +47,7 @@ export function ScrollNavigator() {
         aria-label="Scroll smoothly to bottom"
         className={styles.btn}
       >
-        <ArrowDown size={14} />
+        <ArrowDown className="bs-icon-sm" />
       </button>
     </div>
   );

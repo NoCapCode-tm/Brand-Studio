@@ -108,8 +108,7 @@ export function LuxurySelect({
         </span>
 
         <ChevronDown
-          size={14}
-          className={`${styles.chevron} ${open ? styles.chevronOpen : ''}`}
+          className={`bs-icon-xs ${styles.chevron} ${open ? styles.chevronOpen : ''}`}
         />
       </button>
 
@@ -153,7 +152,7 @@ export function LuxurySelect({
                   {opt.meta && <span className={styles.optMeta}>{opt.meta}</span>}
                 </div>
 
-                {isSelected && <Check size={14} className={styles.checkIcon} />}
+                {isSelected && <Check className="bs-icon-xs" />}
               </li>
             );
           })}

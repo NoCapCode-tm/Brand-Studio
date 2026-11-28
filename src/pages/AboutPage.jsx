@@ -78,7 +78,7 @@ export function AboutPage() {
             </p>
             <div className={styles.ctaPad}>
               <Link to="/contact" className="bs-link-hairline">
-                VISIT THE AGRA FLAGSHIP <ArrowRight size={14} />
+                VISIT THE AGRA FLAGSHIP <ArrowRight className="bs-icon-xs" />
               </Link>
             </div>
           </div>
@@ -122,7 +122,7 @@ export function AboutPage() {
                 CONTACT &amp; DIRECTIONS
               </Link>
               <Link to="/shop" className="bs-link-hairline">
-                EXPLORE COLLECTION <ArrowRight size={14} />
+                EXPLORE COLLECTION <ArrowRight className="bs-icon-xs" />
               </Link>
             </div>
           </div>

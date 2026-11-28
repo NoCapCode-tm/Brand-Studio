@@ -27,7 +27,7 @@ export function NewsletterSection() {
 
         {submitted ? (
           <div className={styles.confirmed}>
-            <Check size={16} />
+            <Check className="bs-icon-sm" />
             <span>Welcome to Brand Studio Agra Private List</span>
           </div>
         ) : (
@@ -45,7 +45,7 @@ export function NewsletterSection() {
               className={styles.input}
             />
             <button type="submit" className={styles.submitBtn}>
-              SUBSCRIBE <ArrowRight size={14} />
+              SUBSCRIBE <ArrowRight className="bs-icon-xs" />
             </button>
           </form>
         )}

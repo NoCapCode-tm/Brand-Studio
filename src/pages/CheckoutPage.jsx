@@ -62,7 +62,7 @@ export function CheckoutPage() {
         <section className={styles.confirmSection}>
           <div className={`bs-container ${styles.confirmBox}`}>
             <div className={styles.confirmIcon}>
-              <Check size={24} />
+              <Check className="bs-icon-lg" />
             </div>
             <p className="bs-eyebrow">ORDER CONFIRMED</p>
             <h1 className="bs-display-section">Thank you, {form.fullName || 'Guest'}.</h1>
@@ -104,12 +104,12 @@ export function CheckoutPage() {
         <div className={`bs-container ${styles.headerInner}`}>
           <div>
             <Link to="/shop" className={styles.backLink}>
-              <ArrowLeft size={14} /> BACK TO COLLECTION
+              <ArrowLeft className="bs-icon-xs" /> BACK TO COLLECTION
             </Link>
             <h1 className="bs-display-sub">Atelier Checkout</h1>
           </div>
           <div className={styles.secureBadge}>
-            <Lock size={14} />
+            <Lock className="bs-icon-xs" />
             <span>256-Bit Encrypted Checkout</span>
           </div>
         </div>
@@ -352,7 +352,7 @@ export function CheckoutPage() {
                   </button>
 
                   <p className={styles.payNote}>
-                    <ShieldCheck size={16} />
+                    <ShieldCheck className="bs-icon-md" />
                     <span>Credit Cards, Debit Cards &amp; NFC Mobile Payments Accepted</span>
                   </p>
                 </div>

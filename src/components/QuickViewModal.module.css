@@ -50,7 +50,8 @@
 }
 
 .mediaWrap {
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 4 / 3;
+  max-height: 42vh;
   overflow: hidden;
 }
 
@@ -161,7 +162,7 @@
 
 .sizeGrid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(3.1rem, 1fr));
   gap: 0.5rem;
 }
 
@@ -262,10 +263,17 @@
 
   .mediaWrap {
     aspect-ratio: auto;
+    max-height: none;
     height: 100%;
   }
 
   .content {
     padding: 2.5rem;
+  }
+}
+
+@media (min-width: 1920px) {
+  .dialog {
+    max-width: 72rem;
   }
 }
